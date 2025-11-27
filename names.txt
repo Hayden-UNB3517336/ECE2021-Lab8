@@ -1,2 +1,10 @@
 Hayden 
+<<<<<<< HEAD
 Brady 
+=======
+Brady 
+
+Lukas 
+Enzo
+Charles
+>>>>>>> test_branch
